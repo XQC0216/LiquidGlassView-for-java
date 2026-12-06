@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- ================= 背景内容 ================= -->
+    <LinearLayout
+        android:id="@+id/aeMainLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            app:cardCornerRadius="26dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#1F000000"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="170dp"
+                    android:layout_height="340dp"
+                    android:orientation="vertical">
+
+                    <FrameLayout
+                        android:layout_width="170dp"
+                        android:layout_height="170dp"
+                        android:background="?attr/colorSurface">
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:textSize="18sp"
+                            android:maxLines="9"
+                            android:ellipsize="end"
+                            android:textColor="?attr/colorOnSurface"
+                            android:text="背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容" />
+
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="170dp"
+                        android:layout_height="170dp"
+                        android:background="#1C1B1F">
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:textSize="18sp"
+                            android:maxLines="9"
+                            android:ellipsize="end"
+                            android:textColor="#FFFFFFFF"
+                            android:text="背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容背后内容" />
+
+                    </FrameLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="170dp"
+                    android:layout_height="340dp"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="170dp"
+                        android:layout_height="170dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/p1" />
+
+                    <ImageView
+                        android:layout_width="170dp"
+                        android:layout_height="170dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/p2" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+    <!-- ================= 液态玻璃按钮 ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <com.ae.glass.LiquidGlassView
+            android:id="@+id/glassView"
+            android:layout_width="160dp"
+            android:layout_height="100dp"
+            app:cornerRadius="60dp"
+            app:blurSize="10"
+            app:dispersionSize="2dp"
+            app:dispersionWidth="20dp"
+            app:refractionSize="18dp"
+            app:refractionWidth="30dp"
+            app:drag="true"
+            app:realTime="true"
+            app:cpuRendering="false"
+            app:lightingEffect="true"
+            app:lightingWidth="200dp"
+            app:lightingColor="#FFFFFFFF"
+            app:bgColor="#66FFFFFF"
+            app:frostedIntensity="0"
+            app:edgeGlowColor="#99FFFFFF"
+            app:edgeGlowWidth="1dp"
+            app:edgeGlowAlpha="0.25">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="#CC1C1B1F"
+                android:text="按钮" />
+
+        </com.ae.glass.LiquidGlassView>
+
+    </LinearLayout>
+
+    <!-- ================= 底部参数面板 ================= -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_gravity="bottom"
+        android:layout_margin="12dp"
+        app:cardCornerRadius="26dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#A2FFFFFF"
+        app:strokeColor="#1F000000"
+        app:strokeWidth="1dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#00000000">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- 宽度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textWidth"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="宽度: 220dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarWidth"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="1"
+                    android:valueTo="400"
+                    android:value="220"
+                    android:stepSize="1" />
+
+                <!-- 高度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textHeight"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="高度: 220dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarHeight"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="1"
+                    android:valueTo="400"
+                    android:value="220"
+                    android:stepSize="1" />
+
+                <!-- 上下位置 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textLaHeight"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="上下位置: 0dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarLaHeight"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="-300"
+                    android:valueTo="300"
+                    android:value="0"
+                    android:stepSize="1" />
+
+                <!-- 模糊强度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textBlur"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="模糊强度: 10" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarBlur"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="25"
+                    android:value="10"
+                    android:stepSize="1" />
+
+                <!-- 噪点 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textFrostedIntensity"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="噪点：0" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarFrostedIntensity"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="100"
+                    android:value="0"
+                    android:stepSize="1" />
+
+                <!-- 折射大小 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textRefractionSize"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="折射大小: 18dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarRefractionSize"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="20"
+                    android:value="18"
+                    android:stepSize="1" />
+
+                <!-- 折射宽度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textRefractionWidth"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="折射宽度: 30dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarRefractionWidth"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="200"
+                    android:value="30"
+                    android:stepSize="1" />
+
+                <!-- 色散大小 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textDispersionSize"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="色散大小: 2dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarDispersionSize"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="10"
+                    android:value="2"
+                    android:stepSize="1" />
+
+                <!-- 色散宽度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textDispersionWidth"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="色散宽度: 20dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarDispersionWidth"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="200"
+                    android:value="20"
+                    android:stepSize="1" />
+
+                <!-- 边缘光效宽度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textEdgeGlowWidth"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="边缘光效宽度: 1dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarEdgeGlowWidth"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="100"
+                    android:value="1"
+                    android:stepSize="1" />
+
+                <!-- 边缘光效透明度 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textEdgeGlowAlpha"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="边缘光效透明度: 0.15" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarEdgeGlowAlpha"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="100"
+                    android:value="15"
+                    android:stepSize="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEdgeGlowColor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="选择边缘光效颜色" />
+
+                <!-- 圆角半径 -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textCornerRadius"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="圆角半径: 60dp" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarCornerRadius"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="160"
+                    android:value="60"
+                    android:stepSize="1" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchSquircle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:checked="true"
+                    android:text="超椭圆圆角 (Squircle)" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/textSquircleN"
+                    style="@style/TextAppearance.App.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="超椭圆指数 N: 4.0" />
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/seekBarSquircleN"
+                    style="@style/Widget.App.Slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="60"
+                    android:value="20"
+                    android:stepSize="1" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchCpuRendering"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:checked="false"
+                    android:text="渲染方式 (cpuRendering)" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorPicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="选择背景颜色" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

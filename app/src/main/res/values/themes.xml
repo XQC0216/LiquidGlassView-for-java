@@ -1,0 +1,59 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#5071A4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DDF0FF</item>
+        <item name="colorOnPrimaryContainer">#002A5D</item>
+        <item name="colorSecondary">#625B71</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1C1B1F</item>
+        <item name="colorOnSurfaceVariant">#49454F</item>
+        <item name="colorOutline">#79747E</item>
+        <item name="colorSurfaceVariant">#E0E6EC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorBackground">#EDF3F7</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="TextAppearance.App.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+
+    <!--
+        ★ 粗轨道 + 小滑块：轨道 20dp，滑块直径 16dp → 轨道比滑块高
+        ★ 白色滑块 + 描边，避免和紫色轨道同色看不见
+    -->
+    <style name="Widget.App.Slider" parent="Widget.MaterialComponents.Slider">
+        <item name="trackHeight">20dp</item>
+        <item name="trackCornerRadius">10dp</item>
+        <item name="trackColorActive">?attr/colorPrimary</item>
+        <item name="trackColorInactive">?attr/colorSurfaceVariant</item>
+
+        <!-- ★ 关键：thumbRadius 8dp → 滑块直径 16dp，小于 20dp 轨道 → 轨道比滑块高 -->
+        <item name="thumbRadius">8dp</item>
+        <item name="thumbColor">?attr/colorSurface</item>
+        <item name="thumbStrokeWidth">0dp</item>
+        <item name="thumbStrokeColor">?attr/colorPrimary</item>
+        <item name="thumbElevation">0dp</item>
+
+        <item name="haloRadius">16dp</item>
+        <item name="haloColor">@android:color/transparent</item>
+
+        <item name="tickVisible">false</item>
+        <item name="labelBehavior">gone</item>
+        <item name="android:splitTrack">false</item>
+    </style>
+
+    <!--
+        ★ 新增：ThemeOverlay —— 让代码里 new 出来的 Slider 也能用上面的样式
+        parent="" → 只做覆盖，其他属性继承当前 Activity 主题
+    -->
+    <style name="ThemeOverlay.App.Slider" parent="">
+        <item name="sliderStyle">@style/Widget.App.Slider</item>
+    </style>
+
+</resources>

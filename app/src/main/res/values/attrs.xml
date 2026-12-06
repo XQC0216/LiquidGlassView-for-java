@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="LiquidGlassView">
+        <attr name="cornerRadius" format="dimension" />
+        <attr name="blurSize" format="float" />
+        <attr name="bgColor" format="color" />
+        <attr name="refractionSize" format="dimension" />
+        <attr name="refractionWidth" format="dimension" />
+        <attr name="dispersionSize" format="dimension" />
+        <attr name="dispersionWidth" format="dimension" />
+        <attr name="drag" format="boolean" />
+        <attr name="realTime" format="boolean" />
+        <attr name="lightingEffect" format="boolean" />
+        <attr name="lightingColor" format="color" />
+        <attr name="lightingWidth" format="dimension" />
+        <attr name="frostedIntensity" format="float" />
+        <attr name="edgeGlowColor" format="color" />
+        <attr name="edgeGlowWidth" format="dimension" />
+        <attr name="edgeGlowAlpha" format="float" />
+        <attr name="useSquircle" format="boolean" />
+        <attr name="squircleN" format="float" />
+        <attr name="cpuRendering" format="boolean" />
+    </declare-styleable>
+    
+</resources>
